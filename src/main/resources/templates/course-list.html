@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" th:href="@{/css/main.css}">
+    <link rel="stylesheet" th:href="@{/css/header.css}">
+    <link rel="stylesheet" th:href="@{/css/footer.css}">
+    <title>Course List</title>
+</head>
+<body>
+<header th:replace="~{header-and-footer::Header}">
+    <h1>Some header text</h1>
+</header>
+<main>
+    <h2>Course List</h2>
+    <table>
+        <tr>
+            <th>Count</th>
+            <th>Code</th>
+            <th>Name</th>
+            <th>Link</th>
+        </tr>
+        <tr th:each="course, status : ${courses}">
+            <td th:text="${status.count}"></td>
+            <td th:text="${course.code}"></td>
+            <td th:text="${course.name}"></td>
+            <td><a th:href="@{/courses/{code}(code=${course.code})}">View</a></td>
+        </tr>
+    </table>
+    <p>
+        <a th:href="@{/index}">Index</a>
+    </p>
+</main>
+<footer th:replace="~{header-and-footer::footer}">
+    Some footer text
+</footer>
+</body>
+</html>
