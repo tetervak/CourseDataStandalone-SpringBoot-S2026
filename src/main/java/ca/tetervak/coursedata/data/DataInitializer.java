@@ -26,21 +26,25 @@ public class DataInitializer {
         Student lisa = new Student("Lisa", "Simpson");
         Student marge = new Student("Marge", "Simpson");
         Student homer = new Student("Homer", "Simpson");
+        Student maggie = new Student("Maggie", "Simpson");
 
         Course prog10004 = new Course("PROG10004", "Programming Principles");
         Course syst10082 = new Course("SYST10082", "Operating Systems Fundamentals");
         Course math10025 = new Course("MATH10025", "Mathematics for Computing");
         Course tele10025 = new Course("TELE10025", "Edge to Core: Network Foundations");
+        Course prog32758 = new Course("PROG32758", "Enterprise Java Development");
 
         bart = studentRepository.save(bart);
         lisa = studentRepository.save(lisa);
         marge = studentRepository.save(marge);
         homer = studentRepository.save(homer);
+        maggie = studentRepository.save(maggie);
 
         prog10004 = courseRepository.save(prog10004);
         syst10082 = courseRepository.save(syst10082);
         math10025 = courseRepository.save(math10025);
         tele10025 = courseRepository.save(tele10025);
+        prog32758 = courseRepository.save(prog32758);
 
         bart.registerToCourse(prog10004);
         bart.registerToCourse(syst10082);

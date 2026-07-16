@@ -27,6 +27,9 @@
             <td><a th:href="@{/students/{id}(id=${student.id})}">View</a></td>
         </tr>
     </table>
+    <p th:if="${#lists.isEmpty(students)}" class="error">
+        No students found.
+    </p>
     <p>
         <a th:href="@{/index}">Index</a>
     </p>

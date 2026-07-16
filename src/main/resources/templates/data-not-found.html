@@ -13,9 +13,9 @@
 </header>
 <main>
     <p class="warning">Oops, your data is not found.</p>
-    <p class="message" th:text="${message}">Message</p>
+    <p class="error" th:text="${message}">Message</p>
     <p>
-        <a href="flower-list.html" th:href="@{/flowers}">Flower List</a>
+        <a th:href="@{/index}">Index</a>
     </p>
 </main>
 <footer th:replace="~{header-and-footer::footer}">

@@ -60,12 +60,14 @@ a:hover {
 }
 
 .warning{
-    font-size: larger;
+    margin-left: 2em;
     font-weight: bolder;
+    font-style: italic;
     color: #ff9800;
 }
 
-p.message{
+p.error{
+    margin-left: 2em;
     color: #ad1457;
     font-weight: bolder;
     font-style: oblique;

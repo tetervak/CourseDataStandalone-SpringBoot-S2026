@@ -19,8 +19,9 @@
     <p>
         <span class="output_label">Course name:</span> <span class="output_value" th:text="${course.name}"></span>
     </p>
+
     <h3>Registered Students</h3>
-    <table>
+    <table th:unless="${#lists.isEmpty(course.students)}">
         <tr><th>Count</th>
             <th>Student ID</th>
             <th>First Name</th>
@@ -35,6 +36,9 @@
             <td><a th:href="@{/students/{id}(id=${student.id})}">View</a></td>
         </tr>
     </table>
+    <p th:if="${#lists.isEmpty(course.students)}" class="warning">
+        No students registered for this course.
+    </p>
     <p>
         <a th:href="@{/index}">Index</a>
     </p>

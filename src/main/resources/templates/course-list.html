@@ -27,6 +27,9 @@
             <td><a th:href="@{/courses/{code}(code=${course.code})}">View</a></td>
         </tr>
     </table>
+    <p th:if="${#lists.isEmpty(courses)}" class="error">
+        No courses found.
+    </p>
     <p>
         <a th:href="@{/index}">Index</a>
     </p>
